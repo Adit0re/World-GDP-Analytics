@@ -15,7 +15,7 @@ This project builds a reproducible Python data pipeline that merges historical W
 
  1. Growth Velocity vs. Stability (2000–2020)
 
-![Growth vs Stability](images/growth_vs_stability.png)
+![Growth vs Stability](Images\Macro Scale & Citizen Walfare.png)
 
 * **The Fast & Steady Sweet Spot:** Evaluating 180 economies with complete 21-year records against global medians (**3.17% growth**, **3.45 pp std. dev.**) places **China** (`8.7%`, `σ = 2.5`) and **Indonesia** (`4.9%`, `σ = 1.7`) firmly in the high-growth, low-volatility quadrant. Driven by resilient domestic consumption, Indonesia experienced less annual growth variance than G7 benchmarks including the **US** (`σ = 1.9`), **Japan** (`σ = 2.2`), and **Germany** (`σ = 2.5`).
 * **Commodity & Debt Fragility:** Resource- and tourism-heavy economies (**Azerbaijan**, **Maldives**) exhibited high growth paired with extreme volatility (`σ > 10 pp`), whereas **India** (`5.8%`, `σ = 3.5`) sat right on the global median volatility fault line.
@@ -32,15 +32,8 @@ By indexing both Total GDP and GDP per Capita to `100` in the year 2000, we defi
 | **Japan** | 101.8 | 102.6 | **1.01** | Shrinking population raised per-capita index faster than total GDP |
 
 ### 3. The Exchange-Rate Illusion (Nominal vs. PPP)
-* **Emerging Market Multipliers:** In 2020, adjusting for local price levels via Purchasing Power Parity (PPP) triples **Indonesia’s** effective per-capita income (**~3.1x** nominal USD) and boosts **India’s** by **~3.4x**, reflecting lower domestic service and housing costs (the *Balassa-Samuelson effect*).
+* **Emerging Market Multipliers:** In 2020, adjusting for local price levels via Purchasing Power Parity (PPP) triples **Indonesia’s** effective per-capita income (**approximately 3.1x** nominal USD) and boosts **India’s** by **approximately 3.4x**, reflecting lower domestic service and housing costs (the *Balassa-Samuelson effect*).
 * **Currency Artifacts:** While Japan's nominal USD GDP appeared to drop nearly 30% between 2012 and 2015 due to Yen depreciation, its PPP GDP per capita steadily *increased* from \$38.0k to \$41.7k.
 
----
 
-## Data Engineering & Methodology
-* **Dynamic Multi-Table Ingestion:** Automated removal of trailing malformed CSV columns, wide-to-long reshaping (`.melt()`), and outer relational merging via `functools.reduce`, enforced with `assert` sanity checks to prevent column-duplication bugs.
-* **ISO-3166 Entity Filtering:** Separated sovereign countries (`n = 211` with valid data) from 51 World Bank regional/income aggregates using `pycountry`, with custom overrides to preserve non-standard World Bank territory codes (`XKX` for Kosovo, `CHI` for Channel Islands).
-* **Time-Series Integrity:** Preserved `NaN` values without artificial zero/mean imputation, and enforced complete 21-year balanced panels (`n = 180`) when computing cross-country volatility rankings.
-
----
 
