@@ -15,7 +15,7 @@ This project builds a reproducible Python data pipeline that merges historical W
 
  1. Growth Velocity vs. Stability (2000–2020)
 
-![Growth vs Stability](Images\Macro Scale & Citizen Walfare.png)
+![Growth vs Stability] (Images/Macro Scale & Citizen Walfare.png)
 
 * **The Fast & Steady Sweet Spot:** Evaluating 180 economies with complete 21-year records against global medians (**3.17% growth**, **3.45 pp std. dev.**) places **China** (`8.7%`, `σ = 2.5`) and **Indonesia** (`4.9%`, `σ = 1.7`) firmly in the high-growth, low-volatility quadrant. Driven by resilient domestic consumption, Indonesia experienced less annual growth variance than G7 benchmarks including the **US** (`σ = 1.9`), **Japan** (`σ = 2.2`), and **Germany** (`σ = 2.5`).
 * **Commodity & Debt Fragility:** Resource- and tourism-heavy economies (**Azerbaijan**, **Maldives**) exhibited high growth paired with extreme volatility (`σ > 10 pp`), whereas **India** (`5.8%`, `σ = 3.5`) sat right on the global median volatility fault line.
